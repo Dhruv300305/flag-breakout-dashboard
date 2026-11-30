@@ -1,5 +1,5 @@
 window.BREAKOUT_DASHBOARD_DATA = {
-  "generated_at": "2026-11-28 00:41:29 IST",
+  "generated_at": "2026-12-01 04:24:51 IST",
   "system": {
     "name": "Confirmed Breakout Runner",
     "version": "2.0 (136-Stock Momentum Compounder)",
@@ -8,13 +8,13 @@ window.BREAKOUT_DASHBOARD_DATA = {
   },
   "capital": {
     "initial_pool": 50000.0,
-    "total_equity": 51076.42,
+    "total_equity": 51602.18,
     "cash_balance": 5890.68,
     "invested_capital": 44109.32,
-    "unrealized_pnl_rs": 1076.42,
+    "unrealized_pnl_rs": 1602.18,
     "max_slots": 3,
     "slots_filled": 3,
-    "slot_size": 17025.47
+    "slot_size": 17200.73
   },
   "open_positions": {
     "WELSPUNLIV": {
@@ -27,14 +27,14 @@ window.BREAKOUT_DASHBOARD_DATA = {
       "sl_price": 242.14,
       "flag_high": 259.28,
       "target_measured": 299.98,
-      "peak_price": 284.5,
-      "current_price": 280.35,
+      "peak_price": 286.69,
+      "current_price": 285.52,
       "trail_sl_10ema": 254.08,
-      "hold_days": 5,
-      "unrealized_pnl_pct": 7.78,
-      "unrealized_pnl_rs": 1290.4,
+      "hold_days": 6,
+      "unrealized_pnl_pct": 9.77,
+      "unrealized_pnl_rs": 1621.28,
       "order_id": "DRY-BUY-WELSPUNLIV-1795197730",
-      "trail_sl_20ema": 253.62
+      "trail_sl_20ema": 256.66
     },
     "INDIGO": {
       "symbol": "INDIGO",
@@ -47,13 +47,13 @@ window.BREAKOUT_DASHBOARD_DATA = {
       "flag_high": 5712.0,
       "target_measured": 6412.44,
       "peak_price": 5712.0,
-      "current_price": 5625.0,
+      "current_price": 5659.6,
       "trail_sl_10ema": 5525.4,
-      "hold_days": 1,
-      "unrealized_pnl_pct": -1.87,
-      "unrealized_pnl_rs": -213.98,
+      "hold_days": 2,
+      "unrealized_pnl_pct": -1.27,
+      "unrealized_pnl_rs": -144.78,
       "order_id": "DRY-BUY-INDIGO-1795720637",
-      "trail_sl_20ema": 5389.76
+      "trail_sl_20ema": 5415.47
     },
     "LODHA": {
       "symbol": "LODHA",
@@ -65,13 +65,14 @@ window.BREAKOUT_DASHBOARD_DATA = {
       "sl_price": 1168.63,
       "flag_high": 1237.8,
       "target_measured": 1395.56,
-      "peak_price": 1237.8,
-      "current_price": 1261.2,
+      "peak_price": 1298.7,
+      "current_price": 1251.8,
       "trail_sl_10ema": 1206.33,
-      "hold_days": 0,
-      "unrealized_pnl_pct": 0.0,
-      "unrealized_pnl_rs": 0.0,
-      "order_id": "DRY-BUY-LODHA-1795806689"
+      "hold_days": 1,
+      "unrealized_pnl_pct": 0.78,
+      "unrealized_pnl_rs": 125.68,
+      "order_id": "DRY-BUY-LODHA-1795806689",
+      "trail_sl_20ema": 1179.86
     }
   },
   "watchlist": [
@@ -427,6 +428,76 @@ window.BREAKOUT_DASHBOARD_DATA = {
       "risk_pct": 0.69,
       "target_measured": 119.21,
       "added_at": "2026-11-28 00:41:29"
+    },
+    {
+      "symbol": "DELHIVERY",
+      "shakeout_date": "2026-11-27",
+      "bars_ago": 0,
+      "flag_high": 468.6,
+      "flag_supp": 452.55,
+      "shakeout_low": 452.0,
+      "sl_price": 449.74,
+      "current_close": 458.6,
+      "pole_gain_pct": 20.8,
+      "risk_pct": 1.93,
+      "target_measured": 520.76,
+      "added_at": "2026-12-01 04:24:51"
+    },
+    {
+      "symbol": "M&M",
+      "shakeout_date": "2026-11-27",
+      "bars_ago": 0,
+      "flag_high": 3570.0,
+      "flag_supp": 3444.8,
+      "shakeout_low": 3438.1,
+      "sl_price": 3420.91,
+      "current_close": 3450.0,
+      "pole_gain_pct": 21.6,
+      "risk_pct": 0.84,
+      "target_measured": 3977.03,
+      "added_at": "2026-12-01 04:24:51"
+    },
+    {
+      "symbol": "PNB",
+      "shakeout_date": "2026-11-27",
+      "bars_ago": 0,
+      "flag_high": 156.29,
+      "flag_supp": 145.71,
+      "shakeout_low": 145.25,
+      "sl_price": 144.52,
+      "current_close": 146.5,
+      "pole_gain_pct": 24.3,
+      "risk_pct": 1.35,
+      "target_measured": 176.16,
+      "added_at": "2026-12-01 04:24:51"
+    },
+    {
+      "symbol": "SBIN",
+      "shakeout_date": "2026-11-27",
+      "bars_ago": 0,
+      "flag_high": 1181.6,
+      "flag_supp": 1127.9,
+      "shakeout_low": 1123.05,
+      "sl_price": 1117.43,
+      "current_close": 1123.9,
+      "pole_gain_pct": 20.7,
+      "risk_pct": 0.58,
+      "target_measured": 1310.95,
+      "added_at": "2026-12-01 04:24:51"
+    },
+    {
+      "symbol": "PATANJALI",
+      "shakeout_date": "2026-11-27",
+      "bars_ago": 0,
+      "flag_high": 410.5,
+      "flag_supp": 400.05,
+      "shakeout_low": 396.3,
+      "sl_price": 394.32,
+      "current_close": 400.35,
+      "pole_gain_pct": 29.4,
+      "risk_pct": 1.51,
+      "target_measured": 474.72,
+      "added_at": "2026-12-01 04:24:51"
     }
   ],
   "closed_trades": [],
